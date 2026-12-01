@@ -1,0 +1,44 @@
+<!-- Sanchay Murugan · GitHub profile · themed after the city portfolio at https://sanchay-murugan.web.app -->
+
+<a href="https://sanchay-murugan.web.app"><img src="assets/hero.svg" width="100%" alt="Hello, I'm Sanchay Murugan. Aspiring DevOps and cloud engineer, SDE intern at DSK Sustainability Tech. 5+ projects, 2+ years, 20+ hackathons."/></a>
+
+<img src="assets/sign-about.svg" width="100%" alt="About"/>
+
+<img src="assets/about.svg" width="100%" alt="About me. Now: SDE Intern at DSK Sustainability Tech LLP. Studying: B.Sc. IT at Sri Krishna Arts and Science College, CGPA 8.0. Leading: Networking Lead, AWS Student Builder Group. Representing: Google Student Ambassador, Gemini. Track record: 5+ wins across 20+ hackathons. Giving back: mentor to 100+ students. Based in Coimbatore, Tamil Nadu, India."/>
+
+<img src="assets/sign-stack.svg" width="100%" alt="Tech stack"/>
+
+<img src="assets/stack.svg" width="100%" alt="Languages: Python, C++, Java, JavaScript, TypeScript, HTML, CSS. Frontend and backend: React, Next.js, Tailwind CSS, Node.js, Express, REST APIs. Cloud and DevOps: AWS, Google Cloud, Firebase, Cloudflare, Vercel, Git, GitHub, GitHub Actions. Databases: Firestore, MongoDB, PostgreSQL, MySQL, Supabase, Oracle SQL. AI and ML: Gemini, OpenAI, NVIDIA NIM, Hugging Face, DeepSeek, Claude, RAG. Tools and design: VS Code, Cursor, Kiro, Antigravity, Figma, Canva."/>
+
+<img src="assets/sign-projects.svg" width="100%" alt="Projects"/>
+
+<p align="center">
+  <a href="https://aurexia-2026.web.app"><img src="assets/project-aurexia.svg" width="49%" alt="Aurexia: AI-powered mental wellness platform with a voice AI companion, crisis detection and counsellor booking"/></a>
+  <a href="https://skilled-in.web.app"><img src="assets/project-skilledin.svg" width="49%" alt="SkilledIn: AI career and hiring platform: ATS resume scoring, skill quizzes and AI-ranked, verified applicants"/></a>
+</p>
+<p align="center">
+  <a href="https://trace-erase.web.app"><img src="assets/project-traceerase.svg" width="49%" alt="TraceErase: Finds who holds your personal data, gets it deleted under the DPDP Act, and proves it with tamper-proof receipts"/></a>
+  <a href="https://setu-india.web.app"><img src="assets/project-setu.svg" width="49%" alt="SETU: Voice-first AI skilling assistant that guides people to the right course over an ordinary phone call"/></a>
+</p>
+<p align="center">
+  <a href="https://vikasvaani.web.app"><img src="assets/project-vikasvaani.svg" width="49%" alt="VikasVaani: Turns citizens' voice requests in 13 Indian languages into ranked development projects for 263 districts"/></a>
+  <a href="https://vana-saakshi.web.app"><img src="assets/project-vanasaakshi.svg" width="49%" alt="Vana Saakshi: Forest Rights Act land claims by voice: a toll-free AI phone line, officer dashboards and tamper-proof evidence"/></a>
+</p>
+
+<p align="center"><sub>Source code: <a href="https://github.com/sanchaymurugan22-prog/Aurexia">Aurexia</a> · <a href="https://github.com/sanchaymurugan22-prog/SkilledIn">SkilledIn</a> · <a href="https://github.com/sanchaymurugan22-prog/TraceErase">TraceErase</a> · <a href="https://github.com/sanchaymurugan22-prog/SETU">SETU</a> · <a href="https://github.com/sanchaymurugan22-prog/VikasVaani">VikasVaani</a> · <a href="https://github.com/sanchaymurugan22-prog/Vana-Saakshi">Vana Saakshi</a></sub></p>
+
+<img src="assets/sign-activity.svg" width="100%" alt="Activity"/>
+
+<p align="center"><img src="profile-3d-contrib/profile-city.svg" width="100%" alt="My GitHub contributions, drawn as a 3D city that grows with every commit"/></p>
+<p align="center"><sub>Every commit adds a building. The city is redrawn every day by a GitHub Action.</sub></p>
+
+<img src="assets/sign-connect.svg" width="100%" alt="Let's connect"/>
+
+<p align="center">
+  <a href="https://sanchay-murugan.web.app"><img src="assets/btn-portfolio.svg" width="23%" alt="Visit my portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sanchay-murugan/"><img src="assets/btn-linkedin.svg" width="23%" alt="LinkedIn"/></a>
+  <a href="mailto:sanchay.murugan.official@gmail.com"><img src="assets/btn-email.svg" width="23%" alt="Email sanchay.murugan.official@gmail.com"/></a>
+  <a href="https://sanchay-murugan.web.app/assets/resume.pdf"><img src="assets/btn-resume.svg" width="23%" alt="Resume"/></a>
+</p>
+
+<a href="https://sanchay-murugan.web.app"><img src="assets/footer.svg" width="100%" alt="Thanks for visiting my city"/></a>

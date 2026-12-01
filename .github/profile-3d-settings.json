@@ -1,0 +1,21 @@
+{
+  "type": "normal",
+  "fileName": "profile-city.svg",
+  "backgroundColor": "#fbf8f3",
+  "foregroundColor": "#1c1a24",
+  "strongColor": "#e8602c",
+  "weakColor": "#8d8796",
+  "radarColor": "#e8602c",
+  "growingAnimation": true,
+  "contribColors": ["#e9e2d6", "#ffd2b0", "#ffa66b", "#e8602c", "#9a3412"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#15131d",
+    "foregroundColor": "#f3eee6",
+    "strongColor": "#ffa06b",
+    "weakColor": "#8a8496",
+    "radarColor": "#ff7a3d",
+    "growingAnimation": true,
+    "contribColors": ["#2a2634", "#5a2b17", "#a2441d", "#ff7a3d", "#ffc49a"]
+  }
+}
