@@ -42,3 +42,22 @@
 </p>
 
 <a href="https://sanchay-murugan.web.app"><img src="assets/footer.svg" width="100%" alt="Thanks for visiting my city"/></a>
+
+<!-- intro: start -->
+### About Sanchay Murugan
+
+Sanchay Murugan is an aspiring AI & ML Engineer from Coimbatore, India. He is an SDE Intern at DSK Sustainability Tech LLP and a B.Sc. IT student at Sri Krishna Arts and Science College. He is also the Networking Lead of the AWS Student Builder Group at his college and a Google Student Ambassador (Gemini).
+
+**Projects**
+
+- [Hunter's Shield](https://hunters-shield.web.app): a prototype UPI payment app that checks payments for scams before the PIN, built with Team Cranial Remission
+- [Kurinji](https://kurinji-india.web.app): AI that identifies forest animals from photos and sounds, and says when it is not sure
+- [Vana Saakshi](https://vana-saakshi.web.app): voice-first land claims under the Forest Rights Act
+- [TraceErase](https://trace-erase.web.app): personal data deletion with proof, built with Team Cranial Remission
+- [SETU](https://setu-india.web.app): a voice-first AI skilling assistant over a phone call
+- [VikasVaani](https://vikasvaani.web.app): citizens' requests turned into ranked development projects
+- [SkilledIn](https://skilled-in.web.app): an AI career and hiring platform
+- [Aurexia](https://aurexia-2026.web.app): an AI mental wellness platform
+
+**Find me:** [Portfolio](https://sanchay-murugan.web.app) · [LinkedIn](https://www.linkedin.com/in/sanchay-murugan/) · [Photos](https://sanchay-murugan.web.app/photos)
+<!-- intro: end -->
