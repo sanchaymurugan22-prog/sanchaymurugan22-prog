@@ -1,6 +1,6 @@
 <!-- Sanchay Murugan · GitHub profile · themed after the city portfolio at https://sanchay-murugan.web.app -->
 
-<a href="https://sanchay-murugan.web.app"><img src="assets/hero.svg" width="100%" alt="Hello, I'm Sanchay Murugan. Aspiring AI and ML engineer, SDE intern at DSK Sustainability Tech. 5+ projects, 2+ years, 20+ hackathons."/></a>
+<a href="https://sanchay-murugan.web.app"><img src="assets/hero.svg" width="100%" alt="Hello, I'm Sanchay Murugan. Aspiring AI and ML engineer, SDE intern at DSK Sustainability Tech. 8+ projects, 2+ years, 20+ hackathons."/></a>
 
 <img src="assets/sign-about.svg" width="100%" alt="About"/>
 
@@ -13,19 +13,26 @@
 <img src="assets/sign-projects.svg" width="100%" alt="Projects"/>
 
 <p align="center">
-  <a href="https://aurexia-2026.web.app"><img src="assets/project-aurexia.svg" width="49%" alt="Aurexia: AI-powered mental wellness platform with a voice AI companion, crisis detection and counsellor booking"/></a>
-  <a href="https://skilled-in.web.app"><img src="assets/project-skilledin.svg" width="49%" alt="SkilledIn: AI career and hiring platform: ATS resume scoring, skill quizzes and AI-ranked, verified applicants"/></a>
-</p>
-<p align="center">
-  <a href="https://trace-erase.web.app"><img src="assets/project-traceerase.svg" width="49%" alt="TraceErase: Finds who holds your personal data, gets it deleted under the DPDP Act, and proves it with tamper-proof receipts"/></a>
-  <a href="https://setu-india.web.app"><img src="assets/project-setu.svg" width="49%" alt="SETU: Voice-first AI skilling assistant that guides people to the right course over an ordinary phone call"/></a>
-</p>
-<p align="center">
-  <a href="https://vikasvaani.web.app"><img src="assets/project-vikasvaani.svg" width="49%" alt="VikasVaani: Turns citizens' voice requests in 13 Indian languages into ranked development projects for 263 districts"/></a>
-  <a href="https://vana-saakshi.web.app"><img src="assets/project-vanasaakshi.svg" width="49%" alt="Vana Saakshi: Forest Rights Act land claims by voice: a toll-free AI phone line, officer dashboards and tamper-proof evidence"/></a>
+  <a href="https://hunters-shield.web.app"><img src="assets/project-huntersshield.svg" width="49%" alt="Hunter's Shield: UPI payment app that checks every payment for scams before the PIN, with an AI guardian, ML scoring and RAG"/></a>
+  <a href="https://kurinji-india.web.app"><img src="assets/project-kurinji.svg" width="49%" alt="Kurinji: Open-set AI for camera-trap photos and forest sounds that says &quot;maybe new&quot; instead of forcing a wrong name"/></a>
 </p>
 
-<p align="center"><sub>Source code: <a href="https://github.com/sanchaymurugan22-prog/Aurexia">Aurexia</a> · <a href="https://github.com/sanchaymurugan22-prog/SkilledIn">SkilledIn</a> · <a href="https://github.com/sanchaymurugan22-prog/TraceErase">TraceErase</a> · <a href="https://github.com/sanchaymurugan22-prog/SETU">SETU</a> · <a href="https://github.com/sanchaymurugan22-prog/VikasVaani">VikasVaani</a> · <a href="https://github.com/sanchaymurugan22-prog/Vana-Saakshi">Vana Saakshi</a></sub></p>
+<p align="center">
+  <a href="https://vana-saakshi.web.app"><img src="assets/project-vanasaakshi.svg" width="49%" alt="Vana Saakshi: Forest Rights Act land claims by voice: a toll-free AI phone line, officer dashboards and tamper-proof evidence"/></a>
+  <a href="https://trace-erase.web.app"><img src="assets/project-traceerase.svg" width="49%" alt="TraceErase: Finds who holds your personal data, gets it deleted under the DPDP Act, and proves it with tamper-proof receipts"/></a>
+</p>
+
+<p align="center">
+  <a href="https://setu-india.web.app"><img src="assets/project-setu.svg" width="49%" alt="SETU: Voice-first AI skilling assistant that guides people to the right course over an ordinary phone call"/></a>
+  <a href="https://vikasvaani.web.app"><img src="assets/project-vikasvaani.svg" width="49%" alt="VikasVaani: Turns citizens' voice requests in 13 Indian languages into ranked development projects for 263 districts"/></a>
+</p>
+
+<p align="center">
+  <a href="https://skilled-in.web.app"><img src="assets/project-skilledin.svg" width="49%" alt="SkilledIn: AI career and hiring platform: ATS resume scoring, skill quizzes and AI-ranked, verified applicants"/></a>
+  <a href="https://aurexia-2026.web.app"><img src="assets/project-aurexia.svg" width="49%" alt="Aurexia: AI-powered mental wellness platform with a voice AI companion, crisis detection and counsellor booking"/></a>
+</p>
+
+<p align="center"><sub>Source code: <a href="https://github.com/sanchaymurugan22-prog/Hunters-Shield">Hunter's Shield</a> · <a href="https://github.com/sanchaymurugan22-prog/Kurinji">Kurinji</a> · <a href="https://github.com/sanchaymurugan22-prog/Vana-Saakshi">Vana Saakshi</a> · <a href="https://github.com/sanchaymurugan22-prog/TraceErase">TraceErase</a> · <a href="https://github.com/sanchaymurugan22-prog/SETU">SETU</a> · <a href="https://github.com/sanchaymurugan22-prog/VikasVaani">VikasVaani</a> · <a href="https://github.com/sanchaymurugan22-prog/SkilledIn">SkilledIn</a> · <a href="https://github.com/sanchaymurugan22-prog/Aurexia">Aurexia</a></sub></p>
 
 <img src="assets/sign-activity.svg" width="100%" alt="Activity"/>
 
