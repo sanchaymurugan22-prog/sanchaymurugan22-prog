@@ -1,6 +1,6 @@
 <!-- Sanchay Murugan · GitHub profile · themed after the city portfolio at https://sanchay-murugan.web.app -->
 
-<a href="https://sanchay-murugan.web.app"><img src="assets/hero.svg" width="100%" alt="Hello, I'm Sanchay Murugan. Aspiring DevOps and cloud engineer, SDE intern at DSK Sustainability Tech. 5+ projects, 2+ years, 20+ hackathons."/></a>
+<a href="https://sanchay-murugan.web.app"><img src="assets/hero.svg" width="100%" alt="Hello, I'm Sanchay Murugan. Aspiring AI and ML engineer, SDE intern at DSK Sustainability Tech. 5+ projects, 2+ years, 20+ hackathons."/></a>
 
 <img src="assets/sign-about.svg" width="100%" alt="About"/>
 
@@ -8,7 +8,7 @@
 
 <img src="assets/sign-stack.svg" width="100%" alt="Tech stack"/>
 
-<img src="assets/stack.svg" width="100%" alt="Languages: Python, C++, Java, JavaScript, TypeScript, HTML, CSS. Frontend and backend: React, Next.js, Tailwind CSS, Node.js, Express, REST APIs. Cloud and DevOps: AWS, Google Cloud, Firebase, Cloudflare, Vercel, Git, GitHub, GitHub Actions. Databases: Firestore, MongoDB, PostgreSQL, MySQL, Supabase, Oracle SQL. AI and ML: Gemini, OpenAI, NVIDIA NIM, Hugging Face, DeepSeek, Claude, RAG. Tools and design: VS Code, Cursor, Kiro, Antigravity, Figma, Canva."/>
+<img src="assets/stack.svg" width="100%" alt="AI models: Gemini, Vertex AI, NVIDIA NIM, OpenAI, DeepSeek, Llama, Hugging Face, Groq Whisper. AI methods: RAG, AI agents, prompt engineering, speech AI, OCR, vector search. Languages: Python, C++, Java, JavaScript, TypeScript, HTML, CSS. Frontend and backend: React, Next.js, Tailwind CSS, Node.js, Express, REST APIs. Cloud and deployment: AWS, Google Cloud, Firebase, Cloudflare, Vercel, Git, GitHub, GitHub Actions. Databases: Firestore, MongoDB, PostgreSQL, MySQL, Supabase, Oracle SQL. Tools and design: VS Code, Cursor, Kiro, Antigravity, Figma, Canva."/>
 
 <img src="assets/sign-projects.svg" width="100%" alt="Projects"/>
 
