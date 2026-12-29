@@ -8,7 +8,7 @@
 
 <img src="assets/sign-stack.svg?v=20261230" width="100%" alt="Tech stack"/>
 
-<img src="assets/stack.svg?v=20261230" width="100%" alt="AI models: Gemini, Vertex AI, NVIDIA NIM, OpenAI, DeepSeek, Llama, Hugging Face, Groq Whisper. AI methods: RAG, AI agents, prompt engineering, speech AI, OCR, vector search. Languages: Python, C++, Java, JavaScript, TypeScript, HTML, CSS. Frontend and backend: React, Next.js, Tailwind CSS, Node.js, Express, REST APIs. Cloud and deployment: AWS, Google Cloud, Firebase, Cloudflare, Vercel, Git, GitHub, GitHub Actions. Databases: Firestore, MongoDB, PostgreSQL, MySQL, Supabase, Oracle SQL. Tools and design: VS Code, Cursor, Kiro, Antigravity, Figma, Canva."/>
+<img src="assets/stack.svg?v=20261231" width="100%" alt="AI models: Gemini, Vertex AI, NVIDIA NIM, OpenAI, DeepSeek, Llama, Hugging Face, Groq Whisper. AI methods: RAG, AI agents, prompt engineering, speech AI, OCR, vector search. Machine learning: PyTorch, scikit-learn, XGBoost, Isolation Forest. Languages: Python, C++, Java, JavaScript, TypeScript, HTML, CSS. Frontend and backend: React, Next.js, Tailwind CSS, Node.js, Express, REST APIs. Cloud and deployment: AWS, Google Cloud, Firebase, Cloudflare, Vercel, Git, GitHub, GitHub Actions. Databases: Firestore, MongoDB, PostgreSQL, MySQL, Supabase, Oracle SQL. Tools and design: VS Code, Cursor, Kiro, Antigravity, Figma, Canva."/>
 
 <img src="assets/sign-projects.svg?v=20261230" width="100%" alt="Projects"/>
 
