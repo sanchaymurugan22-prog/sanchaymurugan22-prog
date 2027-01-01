@@ -1,10 +1,10 @@
 <!-- Sanchay Murugan · GitHub profile · themed after the city portfolio at https://sanchay-murugan.web.app -->
 
-<a href="https://sanchay-murugan.web.app"><img src="assets/hero.svg?v=20261230" width="100%" alt="Hello, I'm Sanchay Murugan. Aspiring AI and ML engineer, SDE intern at DSK Sustainability Tech. 8+ projects, 2+ years, 20+ hackathons."/></a>
+<a href="https://sanchay-murugan.web.app"><img src="assets/hero.svg?v=20270101" width="100%" alt="Hello, I'm Sanchay Murugan. Aspiring AI and ML engineer, founder of PixelBolt Technologies, SDE intern at DSK Sustainability Tech. 8+ projects, 2+ years, 20+ hackathons."/></a>
 
 <img src="assets/sign-about.svg?v=20261230" width="100%" alt="About"/>
 
-<img src="assets/about.svg?v=20261230" width="100%" alt="About me. Now: SDE Intern at DSK Sustainability Tech LLP. Studying: B.Sc. IT at Sri Krishna Arts and Science College, CGPA 8.0. Leading: Networking Lead, AWS Student Builder Group. Representing: Google Student Ambassador, Gemini. Track record: 5+ wins across 20+ hackathons. Giving back: mentor to 100+ students. Based in Coimbatore, Tamil Nadu, India."/>
+<img src="assets/about.svg?v=20270101" width="100%" alt="About me. Now: Founder of PixelBolt Technologies. Interning: SDE Intern at DSK Sustainability Tech LLP. Studying: B.Sc. IT at Sri Krishna Arts and Science College, CGPA 8.0. Leading: Networking Lead, AWS Student Builder Group. Representing: Google Student Ambassador, Gemini. Track record: 5+ wins across 20+ hackathons. Giving back: mentor to 100+ students. Based in Coimbatore, Tamil Nadu, India."/>
 
 <img src="assets/sign-stack.svg?v=20261230" width="100%" alt="Tech stack"/>
 
@@ -53,7 +53,7 @@
 <!-- intro: start -->
 ### About Sanchay Murugan
 
-Sanchay Murugan is an aspiring AI & ML Engineer from Coimbatore, India. He is an SDE Intern at DSK Sustainability Tech LLP and a B.Sc. IT student at Sri Krishna Arts and Science College. He is also the Networking Lead of the AWS Student Builder Group at his college and a Google Student Ambassador (Gemini).
+Sanchay Murugan is an aspiring AI & ML Engineer from Coimbatore, India, and the founder of [PixelBolt Technologies](https://pixelbolt-technologies.web.app), which builds websites, portfolios, apps and AI-powered applications and mentors hackathon teams. He is an SDE Intern at DSK Sustainability Tech LLP and a B.Sc. IT student at Sri Krishna Arts and Science College. He is also the Networking Lead of the AWS Student Builder Group at his college and a Google Student Ambassador (Gemini).
 
 **Projects**
 
@@ -66,5 +66,5 @@ Sanchay Murugan is an aspiring AI & ML Engineer from Coimbatore, India. He is an
 - [SkilledIn](https://skilled-in.web.app): an AI career and hiring platform
 - [Aurexia](https://aurexia-2026.web.app): an AI mental wellness platform
 
-**Find me:** [Portfolio](https://sanchay-murugan.web.app) · [LinkedIn](https://www.linkedin.com/in/sanchay-murugan/) · [Photos](https://sanchay-murugan.web.app/photos)
+**Find me:** [Portfolio](https://sanchay-murugan.web.app) · [PixelBolt](https://pixelbolt-technologies.web.app) · [LinkedIn](https://www.linkedin.com/in/sanchay-murugan/) · [Photos](https://sanchay-murugan.web.app/photos)
 <!-- intro: end -->
